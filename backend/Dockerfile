@@ -1,4 +1,4 @@
-FROM node:22.23.4-alpine
+FROM node:26.15.1-alpine
 
 WORKDIR /app
 
